@@ -1,11 +1,12 @@
-# Deskripsi
+# Aplikasi Sederhana: Perhitungan Pajak
+## Deskripsi Program
 
 - Program untuk menghitung total pendapatan dan total pajak dari kumpulan transaksi dibuat menggunakan Python.
 - Program dibuat dengan membagi proses perhitungan ke dalam dua Class yang memproses per satu transaksi dan gabungan transaksi.
 - Perhitungan utama dilakukan per satu transaksi dalam Class Order. Class ini menghitung pajak untuk satu transaksi.
 - Perhitungan total pendapatan dan total pajak dilakukan dalam Class OrderProcessing. Class ini menghitung total dengan memanggil objek yang menggunakan Order dan melakukan perhitungan total pendapatan dan pajak berdasarkan hasil tersebut. Class ini tidak mengakses datanya secara langsung melainkan hanya mendapatkan hasil output dari method yang dipanggil. Hal ini mendemonstrasikan konsep encapsulation.
 
-# Pengujian
+## Pengujian Program
 - Menambahkan tiga data pesanan dengan total harga Rp. 300.000
 - Program menampilkan total pendapatan dan total pajak gabungan yang sesuai dengan kriteria yang ditentukan.
 
